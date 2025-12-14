@@ -1,0 +1,55 @@
+/*
+****You must modify this template to custom-design your Vacation Experience website.***
+
+****You must modify the following CSS properties:  background color, font style/type, font color, text alignment, padding, width property/value, margins, border-radius property/value, box-shadow property/value, font size (not smaller than 10 px), line-height property/value, and list-style property/value ****
+
+Your custom modifications to the CSS template are to be visually appealing. 
+
+Do not change the /* Reset default margin, padding, and border */ /*values.
+
+Use px font size.  Do not use em or other alternatives. 
+*/
+
+/*Sets the web page background color*/
+body{background-color: rgb(255, 255, 255);}
+
+/*sets the style properties of the images*/
+.img{
+       
+    max-width: 40%;
+    width:auto;
+    height:auto;
+    align-content:center;
+    padding: 50px;
+    border-radius: auto;
+    line-height: auto;
+
+}
+/*Creates a small animation when an image is moused over*/
+img {transition-duration: 0.5s;}
+img:hover {scale:102%;}
+/*Sets the properties for the text elements*/
+h1,h2,h3,h4,ul,p{
+    color:rgb(255, 150, 185);
+    text-align:center;
+    font-style:oblique;
+    margin: 20px;
+    border-radius: auto;
+    line-height: auto;
+
+
+}
+
+h1{
+    font-size: 60px;
+    padding: 50px;
+}
+
+p{
+    font-size: 20px;
+    padding: 50px;
+}
+
+h4{padding-top: 200px;}
+
+ul{list-style-type: none;}
